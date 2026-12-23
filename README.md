@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.lettzo.com"><img src="lettzo-logo.png" height="28" alt="Lettzo">&nbsp;&nbsp;</a>
-  <a href="https://asadsiddiqui.framer.website/"><img src="https://img.shields.io/badge/Portfolio-1A1A1A?style=for-the-badge&logo=framer&logoColor=white" alt="Portfolio"></a>
+  <a href="https://asadsiddiqui.dev/"><img src="https://img.shields.io/badge/Portfolio-1A1A1A?style=for-the-badge&logo=framer&logoColor=white" alt="Portfolio"></a>
   <a href="mailto:asad@lettzo.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/asad-siddiqui-6559a72a1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://x.com/AsadSiddiiqui"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
